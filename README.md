@@ -6,7 +6,7 @@
 
 I build web platforms by day, and mobile apps and games of my own
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/bhautikposhiya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bhautik-poshiya/)
 
 </div>
 
