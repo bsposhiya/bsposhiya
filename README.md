@@ -55,6 +55,20 @@ Nearly 6 years of building and supporting web applications, from design through 
 - Liquid that stays level while the tube tilts and pours
 - Undo, extra tube, coins, stars and tube styles
 
+### 🧩 Block Fit — Block puzzle
+*React Native · Expo*
+
+- Drag shapes onto the board and clear full rows and columns
+- A line in a single colour scores triple
+- Own icon, artwork and sounds, with best score and game in progress saved
+
+### 🏹 Arrow Max — Arrow puzzle
+*React Native · Expo*
+
+- Tap arrows to slide them off the board
+- Unlockable levels, a daily puzzle, hints and stars
+- Dark and light themes
+
 ### ⭐ Little Stars — Learning app
 *React Native · Expo*
 
