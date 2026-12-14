@@ -1,8 +1,36 @@
 <div align="center">
 
-# Hi, I'm Bhautik 👋
+# Hi, I'm Bhautik Poshiya 👋
 
-### I build mobile apps and games — puzzles and learning apps for kids
+### Senior MEAN Stack Developer · Ahmedabad, India
+
+I build web platforms by day, and mobile apps and games of my own
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/bhautikposhiya)
+
+</div>
+
+## 🙋 About me
+
+Nearly 6 years of building and supporting web applications, from design through release and monitoring.
+
+- 💳 Payment systems: cards, bank transfers, payment plans, terminals and webhooks
+- 🔄 Moving legacy APIs to **NestJS** in staged releases
+- 🧩 **Angular** microfrontends and reusable component libraries
+- 🔍 Search with Elasticsearch and production performance troubleshooting
+
+## 🧰 Tech stack
+
+**Web**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+
+**Mobile**
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
@@ -10,15 +38,14 @@
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-</div>
+**Also:** RxJS · Sails.js · Express · GraphQL · gRPC · WebSockets · PostgreSQL · Couchbase · Elasticsearch · Docker · SonarQube
 
-## 🙋 About me
+## 💼 Experience
 
-- 📱 Native Android with **Kotlin** and **Jetpack Compose**
-- ⚛️ Cross-platform apps with **React Native** and **Expo**
-- 🎮 Interested in puzzle games, smooth animation and kids' learning
+- **Senior MEAN Stack Developer** — Feb 2023 to present
+- **Jr. Web Developer** — Jan 2021 to Feb 2023: admin panels for card games, medical and gaming front ends, client websites
 
-## 🚀 Projects
+## 🚀 Personal projects
 
 ### 🧪 Sortify — Color Tube Puzzle
 *Kotlin · Jetpack Compose · Material 3 · DataStore*
@@ -42,7 +69,12 @@
 - A new story every day for a year, generated offline
 - Questions after each story, with stars for right answers
 
-## 🛠️ How I work
+### 🃏 Kaali Teeri — Card game
+*HTML5 · installable web app*
 
-- Game rules and app logic covered by tests
-- Offline first: progress is saved on the device
+### 💼 Career Hub — Private job-search app
+*Angular · Express · MongoDB*
+
+## 🎓 Education
+
+**B.Tech, Computer Engineering** — RK University (2017 – 2021)
