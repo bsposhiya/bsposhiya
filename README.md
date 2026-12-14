@@ -83,6 +83,13 @@ Nearly 6 years of building and supporting web applications, from design through 
 - A new story every day for a year, generated offline
 - Questions after each story, with stars for right answers
 
+### ♞ Little Knights — Chess for children
+*React Native · Expo*
+
+- Mini-games that teach every piece, from zero to checkmate
+- 3,000 puzzles by idea, a daily puzzle and a parents' progress page
+- Read-aloud instructions; lessons and puzzles work offline
+
 ### 🃏 Kaali Teeri — Card game
 *HTML5 · installable web app*
 
