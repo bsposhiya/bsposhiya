@@ -38,12 +38,24 @@ Nearly 6 years of building and supporting web applications, from design through 
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-**Also:** RxJS · Sails.js · Express · GraphQL · gRPC · WebSockets · PostgreSQL · Couchbase · Elasticsearch · Docker · SonarQube
+**Also:** Electron · React · SQLite · Flask · RxJS · Sails.js · Express · GraphQL · gRPC · WebSockets · PostgreSQL · Couchbase · Elasticsearch · Docker · SonarQube
 
 ## 💼 Experience
 
 - **Senior MEAN Stack Developer** — Feb 2023 to present
 - **Jr. Web Developer** — Jan 2021 to Feb 2023: admin panels for card games, medical and gaming front ends, client websites
+
+## 🧾 Client project
+
+### 🛒 Shreeji POS — Retail billing system
+*Electron · React · Tailwind · SQLite · Flask · PostgreSQL*
+
+- Offline-first Windows billing app for a retail shop, in Gujarati and English, with a keyboard-first counter screen
+- Item cards by category, a live 80 mm receipt preview, one-tap price changes and an A4 day-closing report
+- Hidden unit rates: bills, receipts and reports show only item, quantity and total
+- Owner and staff logins with automatic midnight logout, and a local REST API behind the same role checks
+- Every bill is saved on the PC first, then backed up to an online database in the background; a new PC can restore everything
+- Owner dashboard and a browser version that share the same logic and database
 
 ## 🚀 Personal projects
 
