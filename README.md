@@ -56,6 +56,7 @@ Nearly 6 years of building and supporting web applications, from design through 
 - Owner and staff logins with automatic midnight logout, and a local REST API behind the same role checks
 - Every bill is saved on the PC first, then backed up to an online database in the background; a new PC can restore everything
 - Owner dashboard and a browser version that share the same logic and database
+- [View the product site](https://shreeji-tobacco-pos.b-s-poshiya.workers.dev/#features)
 
 ## 🚀 Personal projects
 
